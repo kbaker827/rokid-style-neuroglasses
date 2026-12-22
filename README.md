@@ -1,5 +1,7 @@
 # Rokid Style NeuroGlasses
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Audio-first GPT-4o assistant for Rokid AI Glasses Style.
 
 This Android/Kotlin port adapts NeuroGlasses from an iOS companion plus HUD bridge into a standalone Style app. It uses push-to-talk recording, OpenAI transcription, Chat Completions, and OpenAI TTS playback.
